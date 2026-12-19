@@ -24,3 +24,7 @@ Check http://localhost:5001/api/health while forwarding. Run the Jenkins pipelin
 
 ## Student assignment
 Use a separate repository. Implement students, faculty, courses, enrollments and grades. Test the 18-credit semester limit, enrollment conflicts and GPA. Update image references throughout, including Jenkins, and use NodePort 30090. Save PRs, test results, container status, three ready pods and replacement evidence for the report.
+
+## CI/CD Automation
+
+Jenkins automatically tests, builds and deploys the application to Kubernetes after changes to the main branch.
